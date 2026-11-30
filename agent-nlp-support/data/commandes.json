@@ -1,0 +1,6 @@
+{
+  "1234": {"client": "Sara B.", "statut": "livrée", "date": "2026-11-20", "transporteur": "Amana"},
+  "3310": {"client": "Youssef E.", "statut": "en préparation", "date": "2026-11-28", "transporteur": "-"},
+  "4521": {"client": "Imane K.", "statut": "expédiée", "date": "2026-11-26", "transporteur": "CTM Messagerie"},
+  "7788": {"client": "Omar L.", "statut": "retardée", "date": "2026-11-15", "transporteur": "Amana"}
+}

@@ -1,0 +1,100 @@
+{
+  "seuil_confiance": 0.40,
+  "intents": [
+    {
+      "tag": "salutation",
+      "exemples": [
+        "bonjour", "salut", "bonsoir", "coucou", "hello",
+        "bonjour, j'ai besoin d'aide", "salut, vous êtes là ?", "bonjour madame",
+        "bonjour monsieur", "hey", "bonjour à vous", "rebonjour",
+        "bonjour, est-ce que quelqu'un peut m'aider", "salut l'équipe", "bonsoir, une petite question"
+      ],
+      "reponses": [
+        "Bonjour ! Je suis l'assistant du service client. Comment puis-je vous aider ?",
+        "Bonjour ! Posez-moi votre question : commande, remboursement, horaires..."
+      ]
+    },
+    {
+      "tag": "au_revoir",
+      "exemples": [
+        "au revoir", "merci au revoir", "bonne journée", "à bientôt", "merci beaucoup",
+        "c'est tout merci", "bye", "merci pour votre aide", "parfait merci", "bonne soirée",
+        "ciao", "à plus", "super merci", "merci c'est réglé", "je n'ai plus de question"
+      ],
+      "reponses": [
+        "Merci pour votre message, bonne journée !",
+        "Avec plaisir. À bientôt !"
+      ]
+    },
+    {
+      "tag": "suivi_commande",
+      "exemples": [
+        "où est ma commande", "je veux suivre ma commande", "ma commande n'est pas arrivée",
+        "quand vais-je recevoir mon colis", "statut de ma commande 4521",
+        "suivi du colis numéro 1234", "mon colis est en retard", "je n'ai toujours pas reçu mon article",
+        "où en est la livraison", "pouvez-vous vérifier ma commande", "ma commande est bloquée ?",
+        "quand arrive mon paquet", "je souhaite connaître l'état de ma commande",
+        "est-ce que ma commande a été expédiée", "numéro de suivi de ma livraison"
+      ],
+      "reponses": [
+        "Je vérifie votre commande."
+      ]
+    },
+    {
+      "tag": "remboursement",
+      "exemples": [
+        "je veux être remboursé", "comment obtenir un remboursement", "je souhaite retourner un article",
+        "remboursez-moi", "l'article ne me convient pas je veux le renvoyer",
+        "demande de remboursement pour la commande 3310", "je voudrais un avoir",
+        "comment faire un retour", "le produit est défectueux je veux mon argent",
+        "annuler ma commande et être remboursé", "procédure de retour",
+        "je veux renvoyer le produit", "délai de remboursement", "rembourser ma commande",
+        "je n'ai pas encore été remboursé"
+      ],
+      "reponses": [
+        "J'ouvre une demande de remboursement pour vous."
+      ]
+    },
+    {
+      "tag": "horaires",
+      "exemples": [
+        "quels sont vos horaires", "à quelle heure ouvrez-vous", "vous êtes ouverts le samedi ?",
+        "horaires du service client", "jusqu'à quelle heure peut-on vous appeler",
+        "êtes-vous ouverts le dimanche", "heure d'ouverture du magasin", "quand puis-je vous joindre",
+        "le service client est disponible quand", "vous fermez à quelle heure",
+        "horaires d'ouverture", "êtes-vous ouverts aujourd'hui", "à quelle heure fermez-vous le vendredi",
+        "jours d'ouverture", "vous travaillez le week-end ?"
+      ],
+      "reponses": [
+        "Notre service client est ouvert du lundi au vendredi de 9h à 18h et le samedi de 9h à 13h."
+      ]
+    },
+    {
+      "tag": "reclamation",
+      "exemples": [
+        "je veux faire une réclamation", "je suis très mécontent du service", "c'est inadmissible",
+        "le produit reçu est cassé", "j'ai reçu le mauvais article", "votre service est nul",
+        "je veux porter plainte", "le livreur a abîmé mon colis", "il manque un article dans mon colis",
+        "personne ne répond à mes mails", "c'est la troisième fois que j'écris", "service client déplorable",
+        "j'ai été facturé deux fois", "le produit ne fonctionne pas", "je suis déçu de ma commande"
+      ],
+      "reponses": [
+        "Je suis désolé pour ce désagrément. J'enregistre votre réclamation."
+      ]
+    },
+    {
+      "tag": "parler_humain",
+      "exemples": [
+        "je veux parler à un humain", "passez-moi un conseiller", "je veux parler à quelqu'un",
+        "un vrai agent s'il vous plaît", "je ne veux pas parler à un robot",
+        "contacter un conseiller", "mettez-moi en relation avec une personne", "je veux un opérateur",
+        "appeler le service client", "est-ce qu'un humain peut me répondre", "conseiller humain",
+        "je préfère parler à une vraie personne", "transférez-moi à un agent", "numéro de téléphone du support",
+        "je veux être rappelé"
+      ],
+      "reponses": [
+        "Je vous transfère vers un conseiller humain."
+      ]
+    }
+  ]
+}

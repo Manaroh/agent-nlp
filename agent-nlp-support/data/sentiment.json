@@ -1,0 +1,31 @@
+{
+  "positif": [
+    "merci beaucoup c'est parfait", "super service je suis ravi", "très satisfait de ma commande",
+    "livraison rapide, bravo", "excellent produit", "vous êtes géniaux", "merci pour votre aide précieuse",
+    "tout est parfait", "je recommande vivement", "génial merci", "très bonne qualité",
+    "j'adore ce produit", "service impeccable", "merci c'est réglé", "le conseiller était très aimable",
+    "content de mon achat", "rapide et efficace", "top merci", "parfait, bonne journée",
+    "merci infiniment", "très bien", "c'est exactement ce que je voulais", "bravo à l'équipe",
+    "une expérience agréable", "merci, problème résolu"
+  ],
+  "neutre": [
+    "où est ma commande", "quels sont vos horaires", "je veux suivre ma commande 4521",
+    "comment faire un retour", "bonjour", "à quelle heure ouvrez-vous", "numéro de commande 1234",
+    "je souhaite un remboursement", "statut de ma livraison", "êtes-vous ouverts le samedi",
+    "je voudrais des informations", "procédure de retour", "quand arrive mon colis",
+    "je veux parler à un conseiller", "mon adresse email est client@mail.com", "ma commande date du 12 novembre",
+    "est-ce que ma commande a été expédiée", "délai de remboursement", "bonsoir",
+    "je veux modifier mon adresse", "combien coûte la livraison", "au revoir",
+    "jours d'ouverture", "suivi du colis", "commande passée hier"
+  ],
+  "negatif": [
+    "c'est inadmissible", "je suis très mécontent", "service client nul", "produit cassé à la réception",
+    "c'est la troisième fois que j'écris sans réponse", "je suis furieux", "honteux",
+    "vous êtes incompétents", "plus jamais je ne commande chez vous", "très déçu",
+    "mon colis est en retard depuis trois semaines", "personne ne répond c'est scandaleux",
+    "j'ai été facturé deux fois c'est inacceptable", "produit de mauvaise qualité", "arnaque",
+    "je vais porter plainte", "le livreur a abîmé mon colis", "catastrophique", "ça ne marche pas du tout",
+    "je n'ai toujours pas été remboursé, j'en ai marre", "horrible expérience", "lamentable",
+    "j'attends depuis des semaines", "vous vous moquez de moi", "inacceptable"
+  ]
+}

@@ -1,0 +1,11 @@
+# Cœur de l'agent (obligatoire)
+scikit-learn>=1.4
+numpy>=1.26
+joblib>=1.3
+
+# Interface web
+streamlit>=1.30
+
+# Tokenisation, lemmatisation et entités nommées avancées (optionnel mais recommandé)
+# après installation : python -m spacy download fr_core_news_sm
+spacy>=3.7
